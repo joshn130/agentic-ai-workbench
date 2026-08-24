@@ -1,0 +1,6 @@
+Decision: Build the first release as a Python command-line application.
+Action: Josh - run the tests and review each feature.
+Action: Josh - add screenshots after publishing the repository.
+Follow-up: Review possible graphical interface improvements next week.
+Remember to keep secrets and personal data out of the repository.
+
